@@ -1,0 +1,2 @@
+<?php
+require dirname(__DIR__) . '/app/db.php'; $_SESSION=[]; session_destroy(); header('Location: index.php'); exit;
